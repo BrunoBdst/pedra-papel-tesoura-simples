@@ -1,0 +1,5 @@
+utilizamos uma função, essa função
+pede ao usuario "pedra, papel ou tesoura".
+o computador escolhe "pedra, papel ou tesoura"
+o valor dos resultados é comparado (if/else) para checar um vencedor.
+
